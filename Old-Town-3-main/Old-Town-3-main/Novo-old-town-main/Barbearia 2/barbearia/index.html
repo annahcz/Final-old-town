@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cortes clássicos e barba terapia.">
+  <title>💈 Old Town Barbearia & Cabelereiro </title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="💈  Old Town Barbearia & Cabelereiro— página inicial">💈 Old Town Barbearia & Cabelereiro</a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#cardapio">Serviços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+    <header>
+        <nav class="navbar">
+    <div class="logo">MeuSite</div>
+    
+    <!-- Botão para Mobile -->
+    <button class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+
+    <!-- Links do Menu -->
+    <ul class="nav-list" id="nav-list">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Sobre</a></li>
+        <li><a href="#">Serviços</a></li>
+        <li><a href="#">Contato</a></li>
+    </ul>
+</nav>
+    </header>
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+const navList = document.getElementById('nav-list');
+
+mobileMenu.addEventListener('click', () => {
+    // Alterna a classe 'active' para mostrar/esconder o menu
+    navList.classList.toggle('active');
+    
+    // Opcional: Animação simples no botão hambúrguer
+    mobileMenu.classList.toggle('is-active');
+});
+    </script>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <h1 id="hero-title">💈 Old Town Barbearia & Cabelereiro</h1>
+        <p class="lead">Estilo clássico com atitude moderna.</p>
+        <a class="btn" href="#cardapio">Ver serviços</a>
+      </div>
+    </section>
+
+
+    <div class="carousel-container">
+
+    <!-- Slide 1 -->
+    <div class="slide fade">
+        <img src="img/img-barba.jpg" alt="Promoção 1">
+        <div class="caption">Barba Terapia por R$ 45,00 — Oferta Limitada!</div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide fade">
+        <img src="img/img-hidratacao.jpg" alt="Promoção 2">
+        <div class="caption">Hidratação Capilar + Corte por R$ 60,00</div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide fade">
+        <img src="img/img-old.png" alt="Promoção 3">
+        <div class="caption">Agende Online e ganhe 10% de desconto</div>
+    </div>
+
+     <!-- Slide 4 -->
+    <div class="slide fade">
+        <img src="img/img-produto.jpg" alt="Promoção 4">
+       
+    </div>
+
+     <!-- Slide 5 -->
+    <div class="slide fade">
+        <img src="img/img-lavatorio.jpg" alt="Promoção 5">
+    </div>
+
+     <!-- Slide 7 -->
+    <div class="slide fade">
+        <img src="img/img-produtos.jpg" alt="Promoção 7">
+    </div>
+
+
+    <!-- Botões de navegação -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+</div>
+
+<!-- Pontos indicativos -->
+<div class="dots-container">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+</div>
+
+<!-- Script no final do body, depois do HTML carregar -->
+<script src="carosel.js"></script>
+
+
+    <section id="sobre" class="section" aria-labelledby="sobre-title">
+      <div class="container">
+        <h2 id="sobre-title">Sobre nós</h2>
+        <p>Fundada em 2019, a Old Town Barbearia & Cabeleireiro surgiu com a ideia de oferecer um espaço dedicado ao cuidado masculino, unindo praticidade, conforto e um atendimento de excelência. Desde o início, nosso foco sempre foi proporcionar uma experiência completa para clientes que buscam não apenas um corte ou barba bem-feita, mas também um momento de cuidado pessoal e renovação.
+
+Com um ambiente moderno e acolhedor, trabalhamos com diferentes estilos de cortes, tratamentos capilares, barba e procedimentos estéticos masculinos, sempre acompanhando tendências e técnicas atuais. Nossa equipe preza pela atenção aos detalhes e pelo atendimento personalizado, garantindo que cada cliente saia satisfeito, confiante e com um visual alinhado ao seu estilo.
+
+Na Old Town, cada atendimento é pensado para oferecer bem-estar, autoestima e uma experiência diferenciada do começo ao fim. Venha nos visitar e descubra o que é ser parte da família Old Town!
+</p>
+      </div>
+    </section>
+
+    <section id="cardapio" class="section section--alt" aria-labelledby="cardapio-title">
+      <div class="container">
+        <h2 id="cardapio-title">Serviços</h2>
+        <ul class="cards" id="lista-itens" aria-live="polite">
+          <!-- Itens injetados via JS a partir de js/dados.js -->
+        </ul>
+      </div>
+    </section>
+
+    <section id="contato" class="section" aria-labelledby="contato-title">
+      <div class="container">
+        <h2 id="contato-title">Fale com a gente</h2>
+        <form class="form" novalidate aria-describedby="form-help">
+          <p id="form-help" class="muted">Os campos marcados com * são obrigatórios.</p>
+
+          <div class="field">
+            <label for="nome">Nome *</label>
+            <input id="nome" name="nome" type="text" required autocomplete="name" aria-required="true">
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail *</label>
+            <input id="email" name="email" type="email" required autocomplete="email" aria-required="true">
+          </div>
+
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn">Enviar</button>
+          <p id="form-status" role="status" class="form-status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>© <span id="ano"></span> Old Town Barbearia & Cabelereiro — Projeto acadêmico — Curso de Web Design Híbrido · Vocação.</p>
+    </div>
+    <p>Siga-nos nas redes Sociais:</p>
+        <div class="social-links">
+             <a hreh="https://www.instagram.com/annahzc.28/" class="social-icon"><i class="fab fa-instagram"></i></a>
+        </div><p>
+  </footer>
+
+
+  <script src="js/dados.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
